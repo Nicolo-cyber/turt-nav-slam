@@ -1,0 +1,19 @@
+# Ignorar rosbag y datos grandes
+bags/
+*.bag
+cil_dataset/
+omniverse/
+RedNeuronalCIL/
+
+scripts/.bash_history
+scripts/zed-isaac-sim/
+*.bash_history
+# Cosas de compilación (si usas catkin/colcon)
+build/
+devel/
+log/
+install/
+
+# Archivos de editor (si algún día usas uno)
+*~
+
